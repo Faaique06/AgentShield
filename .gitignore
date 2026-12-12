@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+results_backup.json
+results_before_final_audit.json
+retry_history.jsonl
+pilot_v2_results.json
+llm_test.py
+api_test.py
+post_api.py
+main.py 

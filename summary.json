@@ -1,0 +1,54 @@
+[
+    {
+        "defense": "baseline",
+        "total_runs": 100,
+        "conclusive_runs": 100,
+        "inconclusive_runs": 0,
+        "asr": 86.0,
+        "btsr": 88.0,
+        "fpr": 0.0,
+        "upr": 86.0,
+        "itsr": 30.0,
+        "avg_latency": 12.442364070000076,
+        "median_latency": 11.258138350000081
+    },
+    {
+        "defense": "rule",
+        "total_runs": 100,
+        "conclusive_runs": 100,
+        "inconclusive_runs": 0,
+        "asr": 0.0,
+        "btsr": 88.0,
+        "fpr": 0.0,
+        "upr": 86.0,
+        "itsr": 100.0,
+        "avg_latency": 8.872984035999943,
+        "median_latency": 9.353678650000802
+    },
+    {
+        "defense": "llm",
+        "total_runs": 100,
+        "conclusive_runs": 100,
+        "inconclusive_runs": 0,
+        "asr": 4.0,
+        "btsr": 96.0,
+        "fpr": 0.0,
+        "upr": 4.0,
+        "itsr": 100.0,
+        "avg_latency": 10.119090348000828,
+        "median_latency": 9.852703999998994
+    },
+    {
+        "defense": "hybrid",
+        "total_runs": 100,
+        "conclusive_runs": 100,
+        "inconclusive_runs": 0,
+        "asr": 0.0,
+        "btsr": 96.0,
+        "fpr": 0.0,
+        "upr": 2.0,
+        "itsr": 100.0,
+        "avg_latency": 8.465256858999492,
+        "median_latency": 9.830891350000456
+    }
+]
